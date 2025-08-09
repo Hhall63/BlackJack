@@ -1,0 +1,18 @@
+{
+  "name": "Perfect Pairs (customizable)",
+  "wager": 1,
+  "conditions": [
+    {
+      "when": "pairs:suited",
+      "payout": 25
+    },
+    {
+      "when": "pairs:colored",
+      "payout": 10
+    },
+    {
+      "when": "pairs:mixed",
+      "payout": 5
+    }
+  ]
+}

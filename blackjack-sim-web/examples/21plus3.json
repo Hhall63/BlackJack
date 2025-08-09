@@ -1,0 +1,22 @@
+{
+  "name": "21+3 (customizable)",
+  "wager": 1,
+  "conditions": [
+    {
+      "when": "21+3:straight_flush",
+      "payout": 40
+    },
+    {
+      "when": "21+3:trips",
+      "payout": 30
+    },
+    {
+      "when": "21+3:straight",
+      "payout": 10
+    },
+    {
+      "when": "21+3:flush",
+      "payout": 5
+    }
+  ]
+}
